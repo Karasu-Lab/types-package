@@ -107,7 +107,10 @@ export {
 export {
     type ActiveSession,
     type AuthSession,
+    type SessionApplication,
+    type SessionClient,
     type SessionDeviceSource,
+    type SessionPlatform,
     type SessionSource,
     type SessionWithSource,
 } from "./session";
